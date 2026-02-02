@@ -1,0 +1,17 @@
+[project]
+name = "qwen3-tts-local"
+version = "0.1.0"
+description = "Qwen3-TTS running locally on Apple Silicon Mac with MPS acceleration"
+readme = "README.md"
+requires-python = "==3.10.*"
+dependencies = [
+  "torch>=2.1.0",
+  "torchaudio>=2.1.0",
+  "gradio>=4.0.0",
+  "numpy>=1.24.0",
+  "huggingface-hub>=0.20.0",
+  "qwen-tts>=0.0.4",
+  "python-dotenv>=1.0.0",
+]
+[tool.uv]
+override-dependencies = ["numba >=0.56", "llvmlite >=0.39"]
